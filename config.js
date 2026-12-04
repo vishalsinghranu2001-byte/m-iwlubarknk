@@ -4,7 +4,7 @@
 // ============================================================
 
 window.SITE = {
-  yourName: "Vishal",
+  yourName: "Vishuuuuu",
   herName: "Tiiiippppiiiii",            // her name or nickname
 
   // The day you started dating (YYYY-MM-DD) — powers the counters
@@ -47,5 +47,5 @@ window.SITE = {
     "I hope we continue to grow together, create more beautiful memories, and always choose each other no matter what the future brings. " +
     "And no matter how much time passes, my heart will always find its way back to you.\n\n" +
     "I love you, Tiiiippppiiiii, today and always. <3",
-  signature: "Forever yours, Vishal ❤️",
+  signature: "Forever yours, Vishuuuuu ❤️",
 };
