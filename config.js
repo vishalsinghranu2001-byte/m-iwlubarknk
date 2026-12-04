@@ -39,11 +39,13 @@ window.SITE = {
   photoSeconds: 4,               // how long each photo stays on screen
 
   // The letter — use \n\n for a new paragraph
-  letterTitle: "My dearest Tiiiippppiiiii,",
+  letterTitle: "Happy anniversary, Tiiiippppiiiii,",
   letter:
-    "Happy 1st anniversary! I still can't believe it's been a whole year since you walked into my life and made everything brighter.\n\n" +
-    "Thank you for every laugh, every late-night call, every hug, and for loving me even on my worst days.\n\n" +
-    "This past year has been my favourite story, and I can't wait to keep writing it with you — season after season.\n\n" +
-    "I love you, today and always.",
+    "My love, I'm truly grateful for every moment we've shared together and for all the memories we've created along the way.\n\n" +
+    "Thank you for loving me, supporting me, and staying by my side through everything we've been through. Having you in my life is something I'll always be thankful for.\n\n" +
+    "You're not only the person I love, but also my comfort, my happiness, and my favorite person.\n\n" +
+    "I hope we continue to grow together, create more beautiful memories, and always choose each other no matter what the future brings. " +
+    "And no matter how much time passes, my heart will always find its way back to you.\n\n" +
+    "I love you, Tiiiippppiiiii, today and always. <3",
   signature: "Forever yours, Vishal ❤️",
 };
